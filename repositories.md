@@ -1,1 +1,68 @@
-Howto
+
+# Paketrepositorien einrichten - Paketquellen
+
+## Release Key importieren
+
+
+Die Pakete von **linuxmuster.net** stehen auf dem Server *pkg.linuxmuster.net* zur Verfügung. Damit der linuxmuster.net-Quelle vertraut wird, muss auf dem Server bzw. dem Ubuntu-Client der linuxmuster.net-Schlüssel installiert werden. Als Benutzer *root* erledigt man das mit folgendem Einzeiler auf der Konsole:
+
+	
+	# wget http://pkg.linuxmuster.net/linuxmuster.net.key -O - | apt-key add -
+
+
+## Paketquellen für den linuxmuster.net-Server
+
+Für das [..:installation:server.setup](../installation/server.setup) müssen die entsprechenden Paketquellen in ''/etc/apt/sources.list.d/linuxmuster-net.list'' eingetragen werden. Hier die Einträge für die jeweiligen Versionen:
+
+### linuxmuster.net 6.2 (Z. Zt. Beta)
+
+ | Repo   | Eintrag in sources.list.d/*.list                                                                                                                     | 
+ | ----   | --------------------------------                                                                                                                     | 
+ | babo62 | deb [http://pkg.linuxmuster.net/](http://pkg.linuxmuster.net/) babo62/ \\ deb-src [http://pkg.linuxmuster.net/](http://pkg.linuxmuster.net/) babo62/ | 
+
+
+### linuxmuster.net 6.1
+
+ | Repo | Eintrag in sources.list.d/*.list                                                                                                                 | 
+ | ---- | --------------------------------                                                                                                                 | 
+ | babo | deb [http://pkg.linuxmuster.net/](http://pkg.linuxmuster.net/) babo/ \\ deb-src [http://pkg.linuxmuster.net/](http://pkg.linuxmuster.net/) babo/ | 
+
+
+### linuxmuster.net 6.0
+
+ | Repo    | Eintrag in sources.list.d/*.list                                                                                                                       | 
+ | ----    | --------------------------------                                                                                                                       | 
+ | precise | deb [http://pkg.linuxmuster.net/](http://pkg.linuxmuster.net/) precise/ \\ deb-src [http://pkg.linuxmuster.net/](http://pkg.linuxmuster.net/) precise/ | 
+
+###  linuxmuster.net 5.1 (obsolet) 
+
+ | Repo             | sources.list                                                                                                | 
+ | ----             | ------------                                                                                                | 
+ | openml5-addons   | deb http://pkg.linuxmuster.net/ openml5-addons/ \\  deb-src http://pkg.linuxmuster.net/ openml5-addons/     | 
+ | openml5-security | deb http://pkg.linuxmuster.net/ openml5-security/ \\  deb-src http://pkg.linuxmuster.net/ openml5-security/ | 
+ | openml5-stable   | deb http://pkg.linuxmuster.net/ openml5-stable/ \\  deb-src http://pkg.linuxmuster.net/ openml5-stable/     | 
+ | openml5-testing  | deb http://pkg.linuxmuster.net/ openml5-testing/ \\  deb-src http://pkg.linuxmuster.net/ openml5-testing/   | 
+
+## Paketquellen für den Ubuntu-Client
+
+ | Repo            | Eintrag in sources.list.d/*.list                                                                                                                                       | 
+ | ----            | --------------------------------                                                                                                                                       | 
+ | trusty          | deb [http://pkg.linuxmuster.net/](http://pkg.linuxmuster.net/) trusty/ \\ deb-src [http://pkg.linuxmuster.net/](http://pkg.linuxmuster.net/) trusty/                   | 
+ | trusty-testing  | deb [http://pkg.linuxmuster.net/](http://pkg.linuxmuster.net/) trusty-testing/ \\ deb-src [http://pkg.linuxmuster.net/](http://pkg.linuxmuster.net/) trusty-testing/   | 
+ | trusty-unstable | deb [http://pkg.linuxmuster.net/](http://pkg.linuxmuster.net/) trusty-unstable/ \\ deb-src [http://pkg.linuxmuster.net/](http://pkg.linuxmuster.net/) trusty-unstable/ | 
+
+## linuxmuster.net 5.1 statt PaedML 5.1 (obsolet)
+
+Aus verschiedenen Gründen können ab 2013 die Repositorien des LMZ (support-netz) und linuxmuster.net divergieren, d.h. man sollte keinesfalls beide Repositorien aktiviert haben.
+Wer also linuxmuster.net statt einer PaedML haben will, muss zuerst die Zeilen von support-netz in */etc/apt/sources.list* und jeder ".list" Datei in */etc/apt/sources.list.d*/ mit einem "#" auskommentieren:
+
+	
+	# paedML Linux package sources
+	#deb http://pkg.lml.support-netz.de/paedml51-updates ./
+	#deb-src http://pkg.lml.support-netz.de/paedml51-updates ./
+
+
+
+
+
+
