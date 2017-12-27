@@ -12,44 +12,52 @@ Die Pakete von **linuxmuster.net** stehen auf dem Server *pkg.linuxmuster.net* z
 
 ## Paketquellen für den linuxmuster.net-Server
 
-Für das [..:installation:server.setup](../installation/server.setup) müssen die entsprechenden Paketquellen in ''/etc/apt/sources.list.d/linuxmuster-net.list'' eingetragen werden. Hier die Einträge für die jeweiligen Versionen:
+Für das Setup müssen die entsprechenden Paketquellen in ``/etc/apt/sources.list.d/linuxmuster-net.list`` eingetragen werden. Hier die Einträge für die jeweiligen Versionen:
 
-### linuxmuster.net 6.2 (Z. Zt. Beta)
+### linuxmuster.net 7.0 testing
+
+ | Repo         | Eintrag in sources.list.d/*.list                                                                                                                     | 
+ | ----         | --------------------------------                                                                                                                     | 
+ | lmn7-testing | `deb http://pkg.linuxmuster.net/ lmn7-testing/` <br> `deb-src http://pkg.linuxmuster.net/ lmn7-testing/` | 
+
+
+
+### linuxmuster.net 6.2 
 
  | Repo   | Eintrag in sources.list.d/*.list                                                                                                                     | 
  | ----   | --------------------------------                                                                                                                     | 
- | babo62 | deb [http://pkg.linuxmuster.net/](http://pkg.linuxmuster.net/) babo62/ \\ deb-src [http://pkg.linuxmuster.net/](http://pkg.linuxmuster.net/) babo62/ | 
+ | babo62 | `deb http://pkg.linuxmuster.net/ babo62/` <br> `deb-src  http://pkg.linuxmuster.net/ babo62`/ | 
 
 
 ### linuxmuster.net 6.1
 
  | Repo | Eintrag in sources.list.d/*.list                                                                                                                 | 
  | ---- | --------------------------------                                                                                                                 | 
- | babo | deb [http://pkg.linuxmuster.net/](http://pkg.linuxmuster.net/) babo/ \\ deb-src [http://pkg.linuxmuster.net/](http://pkg.linuxmuster.net/) babo/ | 
+ | babo | `deb  http://pkg.linuxmuster.net/ babo/` <br> `deb-src  http://pkg.linuxmuster.net/ babo`/ | 
 
 
 ### linuxmuster.net 6.0
 
  | Repo    | Eintrag in sources.list.d/*.list                                                                                                                       | 
  | ----    | --------------------------------                                                                                                                       | 
- | precise | deb [http://pkg.linuxmuster.net/](http://pkg.linuxmuster.net/) precise/ \\ deb-src [http://pkg.linuxmuster.net/](http://pkg.linuxmuster.net/) precise/ | 
+ | precise | `deb  http://pkg.linuxmuster.net/ precise/` <br> `deb-src  http://pkg.linuxmuster.net/ precise`/ | 
 
 ###  linuxmuster.net 5.1 (obsolet) 
 
  | Repo             | sources.list                                                                                                | 
  | ----             | ------------                                                                                                | 
- | openml5-addons   | deb http://pkg.linuxmuster.net/ openml5-addons/ \\  deb-src http://pkg.linuxmuster.net/ openml5-addons/     | 
- | openml5-security | deb http://pkg.linuxmuster.net/ openml5-security/ \\  deb-src http://pkg.linuxmuster.net/ openml5-security/ | 
- | openml5-stable   | deb http://pkg.linuxmuster.net/ openml5-stable/ \\  deb-src http://pkg.linuxmuster.net/ openml5-stable/     | 
- | openml5-testing  | deb http://pkg.linuxmuster.net/ openml5-testing/ \\  deb-src http://pkg.linuxmuster.net/ openml5-testing/   | 
+ | openml5-addons   | `deb http://pkg.linuxmuster.net/ openml5-addons/` <br>  `deb-src http://pkg.linuxmuster.net/ openml5-addons/`     | 
+ | openml5-security | `deb http://pkg.linuxmuster.net/ openml5-security/` <br>  `deb-src http://pkg.linuxmuster.net/ openml5-security`/ | 
+ | openml5-stable   | `deb http://pkg.linuxmuster.net/ openml5-stable/` <br>  `deb-src http://pkg.linuxmuster.net/ openml5-stable/`     | 
+ | openml5-testing  | `deb http://pkg.linuxmuster.net/ openml5-testing/` <br>  `deb-src http://pkg.linuxmuster.net/ openml5-testing/`   | 
 
 ## Paketquellen für den Ubuntu-Client
 
  | Repo            | Eintrag in sources.list.d/*.list                                                                                                                                       | 
  | ----            | --------------------------------                                                                                                                                       | 
- | trusty          | deb [http://pkg.linuxmuster.net/](http://pkg.linuxmuster.net/) trusty/ \\ deb-src [http://pkg.linuxmuster.net/](http://pkg.linuxmuster.net/) trusty/                   | 
- | trusty-testing  | deb [http://pkg.linuxmuster.net/](http://pkg.linuxmuster.net/) trusty-testing/ \\ deb-src [http://pkg.linuxmuster.net/](http://pkg.linuxmuster.net/) trusty-testing/   | 
- | trusty-unstable | deb [http://pkg.linuxmuster.net/](http://pkg.linuxmuster.net/) trusty-unstable/ \\ deb-src [http://pkg.linuxmuster.net/](http://pkg.linuxmuster.net/) trusty-unstable/ | 
+ | trusty          | `deb  http://pkg.linuxmuster.net/ trusty/` <br> `deb-src  http://pkg.linuxmuster.net/ trusty/`                   | 
+ | trusty-testing  | `deb  http://pkg.linuxmuster.net/ trusty-testing/` <br> `deb-src  http://pkg.linuxmuster.net/ trusty-testing/`   | 
+ | trusty-unstable | `deb  http://pkg.linuxmuster.net/ trusty-unstable/` <br> `deb-src  http://pkg.linuxmuster.net/ trusty-unstable/` | 
 
 ## linuxmuster.net 5.1 statt PaedML 5.1 (obsolet)
 
