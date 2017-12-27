@@ -4,7 +4,7 @@
 ## Release Key importieren
 
 
-Die Pakete von **linuxmuster.net** stehen auf dem Server *pkg.linuxmuster.net* zur Verfügung. Damit der linuxmuster.net-Quelle vertraut wird, muss auf dem Server bzw. dem Ubuntu-Client der linuxmuster.net-Schlüssel installiert werden. Als Benutzer *root* erledigt man das mit folgendem Einzeiler auf der Konsole:
+Die Pakete von **linuxmuster.net** stehen auf dem Server http://pkg.linuxmuster.net zur Verfügung. Damit der linuxmuster.net-Quelle vertraut wird, muss auf dem Server bzw. dem Ubuntu-Client der linuxmuster.net-Schlüssel installiert werden. Als Benutzer *root* erledigt man das mit folgendem Einzeiler auf der Konsole:
 
 	# wget http://pkg.linuxmuster.net/linuxmuster.net.key -O - | apt-key add -
 
